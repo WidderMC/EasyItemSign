@@ -13,7 +13,7 @@ To expand the Sign:
 - Italic = <>
 - Obfuscated = {}
 - Bold = []
-- Strickethrough = ()
+- Strikethrough = ()
 - Underlined = /|
 - Color = #XXXXXX <-HexCode
 
@@ -23,7 +23,7 @@ To make it easier, there's a Website where you can enter the Text and the Style 
 
 If you find any bugs or have any Datapack/Mod suggestions, please let me know on my [Discord](https://discord.gg/fy4KuxYKVD).
 
-Downlode the mod [here](https://modrinth.com/project/easyitemsign)
+Download the mod [here](https://modrinth.com/project/easyitemsign)
 
 ### Links
 [My Modrinth](https://modrinth.com/user/Widder)
