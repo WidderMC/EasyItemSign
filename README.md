@@ -1,7 +1,7 @@
 # Easy Item Sign
 ### It’s a small mod that lets you sign items, like you might know from some servers.
 
-To Sing a Item:
+To sign an item:
 
     /sign <Text>
 
@@ -17,7 +17,7 @@ To expand the Sign:
 - Underlined = /|
 - Color = #XXXXXX <-HexCode
 
-To make it easier, there's a Website where you can enter the Text and the Style and the Command are created automatically for you.
+There's a website where you can enter your text and style, and it creates the command for you.
 
 [The Website](https://widdermc.github.io/web-hub/)
 
